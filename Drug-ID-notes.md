@@ -1,10 +1,10 @@
 A place to put notes related to drug identifiers and their provenance, mapping, and policies.
 
 ##NDCs##
+NDC - National Drug Code
 NDCs have been problematic because of the format, which is not always uniformly represented in data sets.
- 
-Example
-DC - National Drug CodeFor example, the NDC for a 100-count bottle of Prozac 20 mg is 0777-3105-02. The first segment of numbers identifies the labeler. In this case, the labeler code "00777" is for Dista Products Company, the labeler of Prozac. The second segment, the product code, identifies the specific strength, dosage form (i.e, capsule, tablet, liquid) and formulation of a drug for a specific manufacturer. In our case, "3105" identifies that this dosage form is a capsule. The third segment is the package code, and it identifies package sizes and types. Our example shows that the package code "02" for this bottle of Prozac identifies that 100 capsules are in the bottle. 
+
+For example, the NDC for a 100-count bottle of Prozac 20 mg is 0777-3105-02. The first segment of numbers identifies the labeler. In this case, the labeler code "00777" is for Dista Products Company, the labeler of Prozac. The second segment, the product code, identifies the specific strength, dosage form (i.e, capsule, tablet, liquid) and formulation of a drug for a specific manufacturer. In our case, "3105" identifies that this dosage form is a capsule. The third segment is the package code, and it identifies package sizes and types. Our example shows that the package code "02" for this bottle of Prozac identifies that 100 capsules are in the bottle. 
 
 RxNorm does some normalization on those variations –  From RxNorm documentation: https://www.nlm.nih.gov/research/umls/rxnorm/docs/2012/rxnorm_doco_full_2012-1.html
  
